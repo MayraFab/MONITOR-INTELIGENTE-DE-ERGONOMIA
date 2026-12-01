@@ -288,7 +288,7 @@
   <script>
     // ======================= Configuración =======================
     const CFG = {
-      URL_MODELO: "./my_pose_model/",
+      URL_MODELO: "./my_model/",
       SIZE: 360,              // resolución de la cámara (px)
       INTERVALO_MS: 100,      // cada cuánto se predice
       VENTANA: 5,             // predicciones promediadas
@@ -449,7 +449,7 @@
         btn.disabled = false;
         btn.textContent = "↻ REINTENTAR";
         const sinModelo = !model;
-        log(sinModelo ? "Error: no se encontró my_pose_model/ (usa Live Server)" : "Error: permiso de cámara denegado", "err");
+        log(sinModelo ? "Error: no se encontró my_model/ (usa Live Server)" : "Error: permiso de cámara denegado", "err");
         pintarEstado("espera");
       }
     }
